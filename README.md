@@ -24,8 +24,8 @@ từ sách. **Tên skill luôn tiếng Anh** (tiền tố `bto-`).
 | `/bto-posthog` | Gắn và kiểm PostHog đủ chuẩn, dashboard Home mở ra là thấy số | tiện ích |
 | `/bto-create-skill` | Biến việc bạn hay lặp lại thành skill của riêng bạn, có [template một trang](bto-create-skill/TEMPLATE.md) | tiện ích |
 
-**Hướng dẫn chi tiết cho học viên (cài từng bước, Claude Code + Cursor, lỗi hay gặp):**
-[HUONG-DAN-HOC-VIEN.md](HUONG-DAN-HOC-VIEN.md)
+**Hướng dẫn chi tiết cho thành viên (cài từng bước, Claude Code + Cursor, lỗi hay gặp):**
+[INSTALL-GUIDE.md](INSTALL-GUIDE.md)
 
 ## Cài
 
@@ -48,7 +48,7 @@ curl -o ~/.claude/skills/bto-sdlc/SKILL.md \
   https://raw.githubusercontent.com/sonpiaz/bto-skills/main/bto-sdlc/SKILL.md
 ```
 
-Dùng **Cursor** hay agent khác: xem [HUONG-DAN-HOC-VIEN.md](HUONG-DAN-HOC-VIEN.md).
+Dùng **Cursor** hay agent khác: xem [INSTALL-GUIDE.md](INSTALL-GUIDE.md).
 
 ## Kiểm đã ăn chưa
 

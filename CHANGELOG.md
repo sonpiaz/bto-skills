@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.16 · 2026-11-28
+
+- Hướng dẫn cài đổi tên thành `INSTALL-GUIDE.md` và gọi người đọc là thành viên. Link cũ `HUONG-DAN-HOC-VIEN.md` vẫn mở được, trỏ sang file mới.
+
 ## 0.0.15 · 2026-11-22
 
 - `bto-competitor-watch`: file `.env` chứa token mà quên `chmod 600` (người dùng khác trên máy đọc được) thì script in cảnh báo kèm lệnh sửa, ở cả Terminal và đầu báo cáo. Báo cáo vẫn được viết. Thêm eval B6.
